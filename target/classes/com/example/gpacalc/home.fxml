@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.gpacalc.controllers.HomeController">
+    <top>
+        <HBox spacing="10" alignment="CENTER" styleClass="header">
+            <Label text="Welcome to GPA Calculator" styleClass="title" />
+        </HBox>
+    </top>
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <Label text="Calculate your GPA easily and interactively." />
+            <Button text="Start GPA Calculator" onAction="#onStart" styleClass="primary-button" />
+        </VBox>
+    </center>
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20" />
+    </padding>
+</BorderPane>

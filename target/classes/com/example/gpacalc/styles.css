@@ -1,0 +1,40 @@
+.header {
+    -fx-background-color: linear-gradient(to right, #ff8800, #d24f20);
+    -fx-padding: 12 16 12 16;
+}
+.title {
+    -fx-font-size: 20px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.primary-button {
+    -fx-font-size: 20px;
+    -fx-background-color: #357edd;
+    -fx-text-fill: white;
+    -fx-padding: 6 12 6 12;
+}
+.primary-button:hover {
+    -fx-background-color: #2a63b8;
+}
+.gpa-large {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+.result-grid {
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1;
+    -fx-padding: 12;
+}
+.delete-button {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+}
+
+Label {
+    -fx-font-size: 13px;
+}
+
+TableView {
+    -fx-border-color: #ddd;
+}
